@@ -17,5 +17,9 @@ form{
   background-color: white;
   display: flex;
   border: 10px solid black;
+  color: black;
   
+}
+.headingName{
+  color: black;
 }
