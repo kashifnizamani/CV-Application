@@ -8,12 +8,26 @@ function App() {
  
 
   return (
-    <>
+    <div className='body'>
+ 
     
-    <PersonalInfo />
-    <EducationalInfo />
-    <ExperienceInfo />
-    </>
+    <form>
+      <h2>Personal Info</h2>
+
+      <PersonalInfo/>
+      <h2>Education</h2>
+      <EducationalInfo/>
+      <h2>Experience</h2>
+      <ExperienceInfo/>
+      <button className='submit'> Submit</button>
+    </form>
+
+    <div className='CV'>
+
+
+    </div>
+   
+    </div>
   )
 }
 
