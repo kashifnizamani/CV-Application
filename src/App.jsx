@@ -1,5 +1,7 @@
 
 import './App.css'
+import EducationalInfo from './components/educationalInfo'
+import ExperienceInfo from './components/experienceInfo'
 import PersonalInfo from './components/personalInfo'
 
 function App() {
@@ -9,6 +11,8 @@ function App() {
     <>
     
     <PersonalInfo />
+    <EducationalInfo />
+    <ExperienceInfo />
     </>
   )
 }
