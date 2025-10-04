@@ -8,6 +8,7 @@
 
 }
 form{
+
   display: flex;
   flex-direction: column;
   margin: 10px;
@@ -15,11 +16,48 @@ form{
 }
 .CV{
   background-color: white;
-  display: flex;
+  display: grid;
+ 
   border: 10px solid black;
   color: black;
+  gap: 0;
+  grid-template-rows: 1fr 2fr 3fr;
   
 }
-.headingName{
-  color: black;
+.info.personal{
+  place-items: center;
+  justify-content: center;
+
 }
+.contact{
+  font-size: 15px;
+  font-weight: 300;
+}
+.headingName{
+    margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.educational, .experience {
+  margin-left: 50px;
+}
+
+.schoolName, .instituteName{
+  font-size: 16px;
+  font-weight: bold;
+}
+.major, .position{
+  font-size: 14px;
+  font-weight: 400;
+  margin-left: 50px;
+}
+.description{
+  font-size: 12px;
+  font-weight: 300;
+  white-space: pre-wrap;
+}
+
+
+
+

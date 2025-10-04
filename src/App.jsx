@@ -46,11 +46,34 @@ function App() {
       </form>
 
       <div className="CV">
-        <h1 className="headingName">{personalInfo.name}</h1>
-        <br />
-        <h3>{personalInfo.email + " | " + [personalInfo.phone]}</h3>
 
-        <p>{educationalInfo.description}</p>
+        <div className="info personal ">
+          <div className="headingName">{personalInfo.name}</div>
+          
+          <div className="contact">{personalInfo.email + " | " + [personalInfo.phone]}</div>
+        </div>
+      
+
+        <span className="info educational">
+            <h2>Education</h2>
+
+           <div className="schoolName"> {educationalInfo.name}</div>
+           <div className="major">{educationalInfo.major}</div>
+           <p className="description">{educationalInfo.description}</p>
+
+        </span>
+
+        <div className="info experience">
+          <h2>Experience</h2>
+
+           <div className="instituteName"> {experienceInfo.name}</div>
+           <div className="position">{experienceInfo.position}</div>
+           <p className="description">{experienceInfo.description}</p>
+
+        </div>
+
+
+        
       </div>
     </div>
   );
